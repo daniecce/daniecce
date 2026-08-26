@@ -1,4 +1,4 @@
-# Cześć, jestem daniecce 👋
+# Cześć, jestem Daniel 👋
 
 **Analityk danych i automatyzacja procesów.** Zamieniam ręczną, powtarzalną robotę
 w Excelu na narzędzia, które klikasz raz — od ETL i modeli danych, przez raporty
