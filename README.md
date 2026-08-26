@@ -4,9 +4,9 @@
 w Excelu na narzędzia, które klikasz raz — od ETL i modeli danych, przez raporty
 Power BI, po gotowe aplikacje desktop i web.
 
-- 🔧 Buduję realne narzędzia dla działów sprzedaży/logistyki, nie dema
-- 📊 Dane od źródła do decyzji: ETL → model → raport/aplikacja
-- 🧰 Python · SQL · Power BI · Excel/openpyxl · Streamlit
+-  Buduję realne narzędzia dla działów sprzedaży/logistyki, nie dema
+-  Dane od źródła do decyzji: ETL → model → raport/aplikacja
+-  Python · SQL · Power BI · Excel/openpyxl · Streamlit
 
 ---
 
